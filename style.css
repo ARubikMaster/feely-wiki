@@ -1,0 +1,31 @@
+:root{
+  --background-color: #303030;
+  --text-color: #e4e4e4;
+  --highligh-color: #00a08b;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+
+    background-color: var(--background-color);
+    margin: 0;
+    padding-left: 10px;
+}
+
+.logo {
+    width: 60px;
+    height: 60px;
+}
+
+.website-title {
+    color: var(--text-color);
+    font-family: "Varela Round", sans-serif;
+}
